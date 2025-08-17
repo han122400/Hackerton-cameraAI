@@ -1,0 +1,17 @@
+실행하기
+uvicorn app:app --reload --host 0.0.0.0 --port 8000
+
+
+#로컬 개발/테스트: opencv-python (윈도우에서 카메라/이미지 띄워볼 수 있음)
+서버/배포(Docker, 클라우드): opencv-python-headless (GUI 없는 환경, 가볍고 충돌 적음)
+
+가상환경 설정
+cd C:\Users\vinny\OneDrive\Desktop\Hackerton\Camera-analyzer
+
+python -m venv .venv
+.\.venv\Scripts\activate   (가상환경 들어가기)
+
+python -m pip install --upgrade pip setuptools wheel
+
+pip install "fastapi==0.115.*" "uvicorn[standard]==0.30.*" ^
+            "mediapipe==0.10.14" "opencv-python==4.10.*" "numpy==1.26.4"
